@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_Transaction
+    description: Transaction in the Ethereum blockchain
+    columns:
+      - name: hash
+        description: >
+          This is very long description that goes on for multiple lines. It should be indented and use the `>` character to indicate that it is a multi-line string.
+        data_tests:
+          - unique
+          - not_null

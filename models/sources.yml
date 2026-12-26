@@ -1,0 +1,9 @@
+VERSION: 2
+sources:
+  - name: eth
+    database: ETH  
+    schema: ETH_SCHEMA  
+    tables:
+      - name: CONTRACTS
+      - name: TOKEN_TRANSFERS
+      - name: TRANSACTIONS
